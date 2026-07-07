@@ -1,0 +1,23 @@
+[   
+    {
+
+        "codigo": 1101,
+        "nombre": "Pepita",
+        "carrera": "Ingeniería de sistemas"
+    
+    },
+    {
+        "codigo": 1001,
+        "nombre": "sergio",
+        "carrera": "econmiks"
+    },
+    {"codigo": 1701, 
+    "nombre": "'hernan'",
+    "carrera": "'Ingeniería de inseriedad'"
+    },
+    {
+        "codigo": 1301,
+         "nombre": "'juanito'",
+         "carrera": "'math'"
+    }
+]
